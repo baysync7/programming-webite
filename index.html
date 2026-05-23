@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Programming with HTML & CSS</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Code<span>Master</span></div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="html-basics.html">HTML Basics</a></li>
+                    <li><a href="css-basics.html">CSS Basics</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Master Web Development</h1>
+            <p>Learn the fundamentals of HTML and CSS to build beautiful, responsive websites from scratch.</p>
+            <div>
+                <a href="html-basics.html" class="btn btn-primary">Start Learning</a>
+                <a href="projects.html" class="btn btn-outline">View Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="section fade-in">
+            <h2>Why Learn HTML & CSS?</h2>
+            <p>HTML and CSS are the building blocks of the web. Every website you visit uses these technologies to create the structure and style that you see. Learning these fundamental skills opens the door to a world of creative possibilities and career opportunities.</p>
+            
+            <div class="features">
+                <div class="feature card">
+                    <div class="feature-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Foundation of Web Development</h3>
+                    <p>HTML and CSS are essential skills for any web developer. They form the foundation upon which all web technologies are built.</p>
+                </div>
+                <div class="feature card">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>In-Demand Skills</h3>
+                    <p>Web development skills are highly sought after in today's job market, with opportunities in various industries worldwide.</p>
+                </div>
+                <div class="feature card">
+                    <div class="feature-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Creative Expression</h3>
+                    <p>Design and build your own websites, bringing your creative ideas to life and sharing them with the world.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>The Journey of Web Development</h2>
+            <p>Web development has evolved significantly since the early days of the internet. What started as simple text documents has transformed into rich, interactive experiences that power our digital lives.</p>
+            
+            <div class="card">
+                <h3>A Brief History</h3>
+                <p>The World Wide Web was invented by Tim Berners-Lee in 1989 while working at CERN. He created HTML as a way to structure documents and link them together. CSS was introduced later in 1996 to separate content from presentation, allowing for more sophisticated designs.</p>
+                <p>Today, HTML5 and CSS3 provide powerful tools for creating modern web experiences, from simple blogs to complex applications that rival traditional desktop software.</p>
+            </div>
+            
+            <div class="card">
+                <h3>How HTML & CSS Work Together</h3>
+                <p>HTML (HyperText Markup Language) provides the structure and content of a webpage, defining elements like headings, paragraphs, images, and links.</p>
+                <p>CSS (Cascading Style Sheets) controls the presentation and layout of these elements, determining colors, fonts, spacing, and positioning.</p>
+                <p>Together, they create the visual experience of websites, with HTML building the foundation and CSS adding the style and design.</p>
+                
+                <div class="code-block">
+                    <pre><code>&lt;!-- HTML Example --&gt;
+&lt;div class="card"&gt;
+  &lt;h2&gt;Welcome to My Website&lt;/h2&gt;
+  &lt;p&gt;This is a paragraph of text.&lt;/p&gt;
+  &lt;button class="btn"&gt;Click Me&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+                </div>
+                
+                <div class="code-block">
+                    <pre><code>/* CSS Example */
+.card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #3498db;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Getting Started</h2>
+            <p>Ready to begin your web development journey? Here's what you'll need:</p>
+            
+            <div class="card">
+                <h3>Essential Tools</h3>
+                <ul>
+                    <li><strong>Text Editor:</strong> Programs like Visual Studio Code, Sublime Text, or Atom make writing code easier with features like syntax highlighting and auto-completion.</li>
+                    <li><strong>Web Browser:</strong> Modern browsers like Chrome, Firefox, or Edge include developer tools that help you inspect and debug your code.</li>
+                    <li><strong>Version Control:</strong> Git helps you track changes to your code and collaborate with others.</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>Learning Path</h3>
+                <p>Follow this recommended learning path to build your skills step by step:</p>
+                <ol>
+                    <li>Start with <a href="html-basics.html">HTML basics</a> to learn how to structure web content</li>
+                    <li>Move on to <a href="css-basics.html">CSS fundamentals</a> to style your HTML</li>
+                    <li>Practice with the <a href="projects.html">beginner projects</a> to apply what you've learned</li>
+                    <li>Explore the <a href="resources.html">resources section</a> for advanced learning materials</li>
+                </ol>
+                <p>Remember, the best way to learn is by doing. Don't be afraid to experiment and build your own projects along the way!</p>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Career Opportunities</h2>
+            <p>Learning HTML and CSS can open doors to various career paths in the tech industry:</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Role</th>
+                        <th>Description</th>
+                        <th>Skills Required</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Front-End Developer</td>
+                        <td>Build user interfaces and interactive elements for websites and applications</td>
+                        <td>HTML, CSS, JavaScript, Frameworks</td>
+                    </tr>
+                    <tr>
+                        <td>Web Designer</td>
+                        <td>Create visual designs and user experiences for websites</td>
+                        <td>HTML, CSS, Design Tools, UX Principles</td>
+                    </tr>
+                    <tr>
+                        <td>Full-Stack Developer</td>
+                        <td>Work on both client and server sides of web applications</td>
+                        <td>HTML, CSS, JavaScript, Backend Languages, Databases</td>
+                    </tr>
+                    <tr>
+                        <td>UI/UX Designer</td>
+                        <td>Design user interfaces and improve user experiences</td>
+                        <td>HTML, CSS, Design Tools, User Research</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html-basics.html">HTML Basics</a></li>
+                <li><a href="css-basics.html">CSS Basics</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resources.html">Resources</a></li>
+            </ul>
+            <p class="copyright">© 2025 CodeMaster. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+        
+        // Dark Mode Toggle
+        const themeToggle = document.getElementById('theme-toggle');
+        const body = document.body;
+        
+        themeToggle.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+            
+            // Update icon
+            const icon = themeToggle.querySelector('i');
+            if (body.classList.contains('dark-mode')) {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+            } else {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+            }
+        });
+        
+        // Collapsible Sections
+        const collapsibles = document.getElementsByClassName('collapsible');
+        
+        for (let i = 0; i < collapsibles.length; i++) {
+            collapsibles[i].addEventListener('click', function() {
+                this.classList.toggle('active');
+                const content = this.nextElementSibling;
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                } else {
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

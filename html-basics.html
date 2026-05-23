@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Basics - Learn Programming with HTML & CSS</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Code<span>Master</span></div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="html-basics.html" class="active">HTML Basics</a></li>
+                    <li><a href="css-basics.html">CSS Basics</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>HTML Basics</h1>
+            <p>Learn the fundamental building blocks of web pages and how to structure content for the web.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="section fade-in">
+            <h2>What is HTML?</h2>
+            <p>HTML (HyperText Markup Language) is the standard markup language for creating web pages. It describes the structure of a web page using a series of elements that tell the browser how to display the content.</p>
+            
+            <div class="card">
+                <h3>Key Concepts</h3>
+                <ul>
+                    <li><strong>Elements:</strong> The building blocks of HTML pages, represented by tags</li>
+                    <li><strong>Tags:</strong> Labels that define elements, usually come in pairs (opening and closing)</li>
+                    <li><strong>Attributes:</strong> Additional information about elements</li>
+                    <li><strong>Nesting:</strong> Placing elements inside other elements</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>HTML Document Structure</h2>
+            <p>Every HTML document follows a basic structure that includes several required elements:</p>
+            
+            <div class="code-block">
+                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Document Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Content goes here --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+            
+            <button class="collapsible">Understanding the Document Structure</button>
+            <div class="collapsible-content">
+                <p><strong>&lt;!DOCTYPE html&gt;</strong> - Declares the document type and HTML version</p>
+                <p><strong>&lt;html&gt;</strong> - The root element that contains all other HTML elements</p>
+                <p><strong>&lt;head&gt;</strong> - Contains meta-information about the document</p>
+                <p><strong>&lt;meta&gt;</strong> - Provides metadata about the HTML document</p>
+                <p><strong>&lt;title&gt;</strong> - Specifies the title of the document (shown in browser tab)</p>
+                <p><strong>&lt;body&gt;</strong> - Contains the visible content of the page</p>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Common HTML Elements</h2>
+            
+            <div class="card">
+                <h3>Text Elements</h3>
+                <div class="code-block">
+                    <pre><code>&lt;h1&gt;Heading Level 1&lt;/h1&gt;
+&lt;h2&gt;Heading Level 2&lt;/h2&gt;
+&lt;h3&gt;Heading Level 3&lt;/h3&gt;
+&lt;h4&gt;Heading Level 4&lt;/h4&gt;
+&lt;h5&gt;Heading Level 5&lt;/h5&gt;
+&lt;h6&gt;Heading Level 6&lt;/h6&gt;
+
+&lt;p&gt;This is a paragraph of text.&lt;/p&gt;
+
+&lt;strong&gt;Bold text&lt;/strong&gt; or &lt;b&gt;Bold text&lt;/b&gt;
+&lt;em&gt;Italic text&lt;/em&gt; or &lt;i&gt;Italic text&lt;/i&gt;
+&lt;u&gt;Underlined text&lt;/u&gt;
+&lt;mark&gt;Highlighted text&lt;/mark&gt;
+&lt;small&gt;Smaller text&lt;/small&gt;
+&lt;del&gt;Deleted text&lt;/del&gt;
+&lt;ins&gt;Inserted text&lt;/ins&gt;
+&lt;sub&gt;Subscript&lt;/sub&gt; and &lt;sup&gt;Superscript&lt;/sup&gt;</code></pre>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3>Lists</h3>
+                <div class="code-block">
+                    <pre><code>&lt;!-- Unordered List --&gt;
+&lt;ul&gt;
+    &lt;li&gt;Item 1&lt;/li&gt;
+    &lt;li&gt;Item 2&lt;/li&gt;
+    &lt;li&gt;Item 3&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;!-- Ordered List --&gt;
+&lt;ol&gt;
+    &lt;li&gt;First item&lt;/li&gt;
+    &lt;li&gt;Second item&lt;/li&gt;
+    &lt;li&gt;Third item&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;!-- Definition List --&gt;
+&lt;dl&gt;
+    &lt;dt&gt;Term&lt;/dt&gt;
+    &lt;dd&gt;Definition&lt;/dd&gt;
+    &lt;dt&gt;Another term&lt;/dt&gt;
+    &lt;dd&gt;Another definition&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3>Links and Images</h3>
+                <div class="code-block">
+                    <pre><code>&lt;!-- Links --&gt;
+&lt;a href="https://example.com"&gt;Link text&lt;/a&gt;
+&lt;a href="about.html"&gt;Internal link&lt;/a&gt;
+&lt;a href="mailto:email@example.com"&gt;Email link&lt;/a&gt;
+&lt;a href="tel:+1234567890"&gt;Phone link&lt;/a&gt;
+&lt;a href="#section-id"&gt;Jump to section&lt;/a&gt;
+
+&lt;!-- Images --&gt;
+&lt;img src="image.jpg" alt="Description of image"&gt;
+&lt;img src="image.jpg" alt="Description" width="300" height="200"&gt;
+
+&lt;!-- Figure with caption --&gt;
+&lt;figure&gt;
+    &lt;img src="image.jpg" alt="Description"&gt;
+    &lt;figcaption&gt;Caption for the image&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3>Tables</h3>
+                <div class="code-block">
+                    <pre><code>&lt;table&gt;
+    &lt;caption&gt;Table Caption&lt;/caption&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Header 1&lt;/th&gt;
+            &lt;th&gt;Header 2&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Row 1, Cell 1&lt;/td&gt;
+            &lt;td&gt;Row 1, Cell 2&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Row 2, Cell 1&lt;/td&gt;
+            &lt;td&gt;Row 2, Cell 2&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+    &lt;tfoot&gt;
+        &lt;tr&gt;
+            &lt;td colspan="2"&gt;Footer spans two columns&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tfoot&gt;
+&lt;/table&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Semantic HTML</h2>
+            <p>Semantic HTML uses tags that convey meaning about the content they contain, making web pages more accessible and SEO-friendly.</p>
+            
+            <div class="card">
+                <h3>Semantic Elements</h3>
+                <div class="code-block">
+                    <pre><code>&lt;header&gt;Site or section header&lt;/header&gt;
+&lt;nav&gt;Navigation links&lt;/nav&gt;
+&lt;main&gt;Main content of the page&lt;/main&gt;
+&lt;article&gt;Self-contained content&lt;/article&gt;
+&lt;section&gt;Thematic grouping of content&lt;/section&gt;
+&lt;aside&gt;Related but tangential content&lt;/aside&gt;
+&lt;footer&gt;Site or section footer&lt;/footer&gt;
+&lt;figure&gt;Self-contained content with optional caption&lt;/figure&gt;
+&lt;figcaption&gt;Caption for a figure&lt;/figcaption&gt;
+&lt;time datetime="2023-05-16"&gt;May 16, 2023&lt;/time&gt;</code></pre>
+                </div>
+                
+                <p>Using semantic elements helps:</p>
+                <ul>
+                    <li>Screen readers and assistive technologies understand your content</li>
+                    <li>Search engines better index your pages</li>
+                    <li>Developers maintain cleaner, more meaningful code</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>Non-Semantic vs. Semantic Example</h3>
+                <p><strong>Non-Semantic Approach:</strong></p>
+                <div class="code-block">
+                    <pre><code>&lt;div class="header"&gt;
+    &lt;div class="logo"&gt;My Website&lt;/div&gt;
+    &lt;div class="nav"&gt;
+        &lt;div class="nav-item"&gt;Home&lt;/div&gt;
+        &lt;div class="nav-item"&gt;About&lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="main-content"&gt;
+    &lt;div class="article"&gt;
+        &lt;div class="article-title"&gt;Article Title&lt;/div&gt;
+        &lt;div class="article-content"&gt;Content here...&lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="footer"&gt;Copyright 2023&lt;/div&gt;</code></pre>
+                </div>
+                
+                <p><strong>Semantic Approach:</strong></p>
+                <div class="code-block">
+                    <pre><code>&lt;header&gt;
+    &lt;div class="logo"&gt;My Website&lt;/div&gt;
+    &lt;nav&gt;
+        &lt;ul&gt;
+            &lt;li&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="#"&gt;About&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;
+&lt;main&gt;
+    &lt;article&gt;
+        &lt;h1&gt;Article Title&lt;/h1&gt;
+        &lt;p&gt;Content here...&lt;/p&gt;
+    &lt;/article&gt;
+&lt;/main&gt;
+&lt;footer&gt;Copyright 2023&lt;/footer&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Forms and Inputs</h2>
+            <p>HTML forms allow users to input data that can be sent to a server for processing.</p>
+            
+            <div class="card">
+                <h3>Basic Form Structure</h3>
+                <div class="code-block">
+                    <pre><code>&lt;form action="/submit-form" method="post"&gt;
+    &lt;!-- Form elements go here --&gt;
+    &lt;input type="submit" value="Submit"&gt;
+&lt;/form&gt;</code></pre>
+                </div>
+                
+                <p><strong>Common Attributes:</strong></p>
+                <ul>
+                    <li><code>action</code>: URL where form data is sent</li>
+                    <li><code>method</code>: HTTP method (get or post)</li>
+                    <li><code>enctype</code>: How form data is encoded when submitted</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>Input Types</h3>
+                <div class="code-block">
+                    <pre><code>&lt;!-- Text inputs --&gt;
+&lt;input type="text" name="username" placeholder="Enter username"&gt;
+&lt;input type="password" name="password" placeholder="Enter password"&gt;
+&lt;input type="email" name="email" placeholder="Enter email"&gt;
+&lt;input type="number" name="age" min="18" max="100"&gt;
+&lt;input type="tel" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"&gt;
+&lt;input type="url" name="website"&gt;
+&lt;textarea name="message" rows="4" cols="50"&gt;Default text&lt;/textarea&gt;
+
+&lt;!-- Selection inputs --&gt;
+&lt;input type="checkbox" name="subscribe" id="subscribe"&gt;
+&lt;label for="subscribe"&gt;Subscribe to newsletter&lt;/label&gt;
+
+&lt;input type="radio" name="gender" id="male" value="male"&gt;
+&lt;label for="male"&gt;Male&lt;/label&gt;
+&lt;input type="radio" name="gender" id="female" value="female"&gt;
+&lt;label for="female"&gt;Female&lt;/label&gt;
+
+&lt;select name="country"&gt;
+    &lt;option value=""&gt;Select a country&lt;/option&gt;
+    &lt;option value="us"&gt;United States&lt;/option&gt;
+    &lt;option value="ca"&gt;Canada&lt;/option&gt;
+    &lt;option value="uk"&gt;United Kingdom&lt;/option&gt;
+&lt;/select&gt;
+
+&lt;!-- Date and time inputs --&gt;
+&lt;input type="date" name="birthdate"&gt;
+&lt;input type="time" name="meeting-time"&gt;
+&lt;input type="datetime-local" name="event-time"&gt;
+&lt;input type="month" name="start-month"&gt;
+&lt;input type="week" name="vacation-week"&gt;
+
+&lt;!-- Other inputs --&gt;
+&lt;input type="color" name="favorite-color"&gt;
+&lt;input type="range" name="rating" min="1" max="10"&gt;
+&lt;input type="file" name="document"&gt;
+&lt;input type="hidden" name="user-id" value="12345"&gt;</code></pre>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3>Form Validation</h3>
+                <p>HTML5 provides built-in form validation features:</p>
+                <div class="code-block">
+                    <pre><code>&lt;!-- Required fields --&gt;
+&lt;input type="text" name="username" required&gt;
+
+&lt;!-- Pattern matching with regular expressions --&gt;
+&lt;input type="text" name="zipcode" pattern="[0-9]{5}" title="Five digit zip code"&gt;
+
+&lt;!-- Min and max values --&gt;
+&lt;input type="number" name="age" min="18" max="100"&gt;
+
+&lt;!-- Min and max length --&gt;
+&lt;input type="text" name="username" minlength="3" maxlength="20"&gt;</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>HTML Best Practices</h2>
+            
+            <div class="card">
+                <h3>Coding Standards</h3>
+                <ul>
+                    <li>Always use lowercase for HTML element names, attributes, and values</li>
+                    <li>Close all HTML elements, even void elements (e.g., <code>&lt;img /&gt;</code>)</li>
+                    <li>Use quotation marks around attribute values</li>
+                    <li>Specify the <code>alt</code> attribute for all images</li>
+                    <li>Declare the document type with <code>&lt;!DOCTYPE html&gt;</code></li>
+                    <li>Use semantic elements whenever possible</li>
+                    <li>Include the <code>lang</code> attribute in the html element</li>
+                    <li>Use proper indentation for nested elements</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>Accessibility</h3>
+                <p>Making your HTML accessible ensures that all users, including those with disabilities, can use your website:</p>
+                <ul>
+                    <li>Use semantic HTML elements</li>
+                    <li>Provide descriptive <code>alt</code> text for images</li>
+                    <li>Use heading elements (<code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code>) in the correct order</li>
+                    <li>Associate form labels with inputs using the <code>for</code> attribute</li>
+                    <li>Ensure sufficient color contrast</li>
+                    <li>Make sure your site is keyboard navigable</li>
+                    <li>Use ARIA attributes when necessary</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>SEO Considerations</h3>
+                <ul>
+                    <li>Use a descriptive <code>&lt;title&gt;</code> element</li>
+                    <li>Include meta description</li>
+                    <li>Use heading tags appropriately</li>
+                    <li>Optimize image <code>alt</code> attributes</li>
+                    <li>Create descriptive link text</li>
+                    <li>Use semantic HTML</li>
+                    <li>Ensure your site is mobile-friendly</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Next Steps</h2>
+            <p>Now that you understand the basics of HTML, you're ready to:</p>
+            
+            <div class="card">
+                <h3>Continue Learning</h3>
+                <p>Move on to <a href="css-basics.html">CSS Basics</a> to learn how to style your HTML content and create visually appealing web pages.</p>
+            </div>
+            
+            <div class="card">
+                <h3>Practice Your Skills</h3>
+                <p>Check out our <a href="projects.html">Projects</a> section for hands-on exercises to reinforce what you've learned.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html-basics.html">HTML Basics</a></li>
+                <li><a href="css-basics.html">CSS Basics</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resources.html">Resources</a></li>
+            </ul>
+            <p class="copyright">© 2025 CodeMaster. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+        
+        // Dark Mode Toggle
+        const themeToggle = document.getElementById('theme-toggle');
+        const body = document.body;
+        
+        themeToggle.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+            
+            // Update icon
+            const icon = themeToggle.querySelector('i');
+            if (body.classList.contains('dark-mode')) {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+            } else {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+            }
+        });
+        
+        // Collapsible Sections
+        const collapsibles = document.getElementsByClassName('collapsible');
+        
+        for (let i = 0; i < collapsibles.length; i++) {
+            collapsibles[i].addEventListener('click', function() {
+                this.classList.toggle('active');
+                const content = this.nextElementSibling;
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                } else {
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

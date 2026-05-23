@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Learn Programming with HTML & CSS</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Code<span>Master</span></div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="html-basics.html">HTML Basics</a></li>
+                    <li><a href="css-basics.html">CSS Basics</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Projects</h1>
+            <p>Apply your HTML and CSS skills with these hands-on projects for beginners.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="section fade-in">
+            <h2>Why Practice with Projects?</h2>
+            <p>Building projects is the most effective way to solidify your programming skills. By applying what you've learned in real-world scenarios, you'll gain practical experience, develop problem-solving abilities, and create a portfolio to showcase your work.</p>
+            
+            <div class="card">
+                <h3>Benefits of Project-Based Learning</h3>
+                <ul>
+                    <li><strong>Reinforces concepts</strong> through practical application</li>
+                    <li><strong>Builds confidence</strong> as you overcome challenges</li>
+                    <li><strong>Develops problem-solving skills</strong> in realistic scenarios</li>
+                    <li><strong>Creates portfolio pieces</strong> to demonstrate your abilities</li>
+                    <li><strong>Prepares you for real-world development</strong> tasks and workflows</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Project 1: Personal Profile Page</h2>
+            
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Coding on laptop" class="project-img">
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span class="tag">Beginner</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                    </div>
+                    <h3>Personal Profile Page</h3>
+                    <p>Create a simple personal profile or resume page to showcase your information, skills, and interests.</p>
+                    
+                    <button class="collapsible">Project Requirements</button>
+                    <div class="collapsible-content">
+                        <h4>Objectives:</h4>
+                        <ul>
+                            <li>Practice basic HTML structure and elements</li>
+                            <li>Apply CSS styling to create an attractive layout</li>
+                            <li>Create a responsive design that works on different devices</li>
+                        </ul>
+                        
+                        <h4>Required Elements:</h4>
+                        <ul>
+                            <li>Header with your name and a navigation menu</li>
+                            <li>About section with a profile picture and bio</li>
+                            <li>Skills section listing your abilities</li>
+                            <li>Education/experience section</li>
+                            <li>Contact information</li>
+                            <li>Footer with copyright information</li>
+                        </ul>
+                        
+                        <h4>CSS Requirements:</h4>
+                        <ul>
+                            <li>Custom color scheme</li>
+                            <li>Custom typography</li>
+                            <li>Responsive layout using media queries</li>
+                            <li>Hover effects for interactive elements</li>
+                        </ul>
+                    </div>
+                    
+                    <button class="collapsible">Code Example: HTML Structure</button>
+                    <div class="collapsible-content">
+                        <div class="code-block">
+                            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;John Doe - Web Developer&lt;/title&gt;
+    &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;div class="container"&gt;
+            &lt;h1&gt;John Doe&lt;/h1&gt;
+            &lt;nav&gt;
+                &lt;ul&gt;
+                    &lt;li&gt;&lt;a href="#about"&gt;About&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href="#skills"&gt;Skills&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href="#experience"&gt;Experience&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href="#contact"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/nav&gt;
+        &lt;/div&gt;
+    &lt;/header&gt;
+    
+    &lt;section id="about" class="about"&gt;
+        &lt;div class="container"&gt;
+            &lt;h2&gt;About Me&lt;/h2&gt;
+            &lt;div class="about-content"&gt;
+                &lt;img src="profile.jpg" alt="John Doe"&gt;
+                &lt;p&gt;I'm a web developer passionate about creating beautiful, functional websites. With a background in design and programming, I bring a unique perspective to every project.&lt;/p&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+    
+    &lt;section id="skills" class="skills"&gt;
+        &lt;div class="container"&gt;
+            &lt;h2&gt;Skills&lt;/h2&gt;
+            &lt;ul class="skills-list"&gt;
+                &lt;li&gt;HTML5&lt;/li&gt;
+                &lt;li&gt;CSS3&lt;/li&gt;
+                &lt;li&gt;JavaScript&lt;/li&gt;
+                &lt;li&gt;Responsive Design&lt;/li&gt;
+                &lt;li&gt;UI/UX Design&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+    
+    &lt;!-- Additional sections for experience and contact --&gt;
+    
+    &lt;footer&gt;
+        &lt;div class="container"&gt;
+            &lt;p&gt;&copy; 2025 John Doe. All rights reserved.&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                        </div>
+                    </div>
+                    
+                    <button class="collapsible">Code Example: CSS Styling</button>
+                    <div class="collapsible-content">
+                        <div class="code-block">
+                            <pre><code>/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 1.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+}
+
+/* Sections */
+section {
+    padding: 4rem 0;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* About section */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.about-content img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Skills section */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    list-style: none;
+}
+
+.skills-list li {
+    background-color: #3498db;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        background-color: #2c3e50;
+        width: 100%;
+        display: none;
+    }
+    
+    nav ul.active {
+        display: flex;
+    }
+    
+    nav ul li {
+        margin: 0;
+        text-align: center;
+    }
+    
+    nav ul li a {
+        display: block;
+        padding: 1rem;
+    }
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Project 2: Product Landing Page</h2>
+            
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1523726491678-bf852e717f6a" alt="Product showcase" class="project-img">
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span class="tag">Intermediate</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Flexbox</span>
+                    </div>
+                    <h3>Product Landing Page</h3>
+                    <p>Create a landing page for a fictional product or service, focusing on attractive design and compelling content.</p>
+                    
+                    <button class="collapsible">Project Requirements</button>
+                    <div class="collapsible-content">
+                        <h4>Objectives:</h4>
+                        <ul>
+                            <li>Practice creating a commercial-style webpage</li>
+                            <li>Implement flexbox for layout</li>
+                            <li>Create visually appealing call-to-action elements</li>
+                            <li>Design a page that converts visitors to customers</li>
+                        </ul>
+                        
+                        <h4>Required Elements:</h4>
+                        <ul>
+                            <li>Header with logo and navigation</li>
+                            <li>Hero section with headline, subheading, and call-to-action button</li>
+                            <li>Features section highlighting product benefits</li>
+                            <li>Pricing section with multiple options</li>
+                            <li>Testimonials from satisfied customers</li>
+                            <li>Contact form for inquiries</li>
+                            <li>Footer with links and copyright information</li>
+                        </ul>
+                        
+                        <h4>CSS Requirements:</h4>
+                        <ul>
+                            <li>Flexbox layout for responsive design</li>
+                            <li>Attractive color scheme appropriate for the product</li>
+                            <li>Custom buttons with hover effects</li>
+                            <li>Card-based design for features and pricing</li>
+                            <li>Responsive navigation menu</li>
+                        </ul>
+                    </div>
+                    
+                    <button class="collapsible">Design Tips</button>
+                    <div class="collapsible-content">
+                        <h4>Color Psychology:</h4>
+                        <ul>
+                            <li><strong>Blue:</strong> Trust, security, stability (good for tech products, financial services)</li>
+                            <li><strong>Green:</strong> Health, growth, nature (good for eco-friendly products, health services)</li>
+                            <li><strong>Red:</strong> Energy, urgency, passion (good for sales, limited-time offers)</li>
+                            <li><strong>Yellow:</strong> Optimism, clarity, warmth (good for cheerful products, children's items)</li>
+                            <li><strong>Purple:</strong> Luxury, creativity, wisdom (good for premium products, beauty items)</li>
+                        </ul>
+                        
+                        <h4>Layout Considerations:</h4>
+                        <ul>
+                            <li>Keep the most important information "above the fold" (visible without scrolling)</li>
+                            <li>Use white space effectively to avoid cluttered appearance</li>
+                            <li>Ensure call-to-action buttons stand out visually</li>
+                            <li>Use a visual hierarchy to guide users through the page</li>
+                            <li>Keep the design consistent with the product's brand identity</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Project 3: Interactive Form</h2>
+            
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="Form on tablet" class="project-img">
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span class="tag">Intermediate</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Forms</span>
+                    </div>
+                    <h3>Interactive Form</h3>
+                    <p>Build a user-friendly form with custom styling and client-side validation using HTML and CSS.</p>
+                    
+                    <button class="collapsible">Project Requirements</button>
+                    <div class="collapsible-content">
+                        <h4>Objectives:</h4>
+                        <ul>
+                            <li>Practice creating and styling form elements</li>
+                            <li>Implement HTML5 form validation</li>
+                            <li>Create a user-friendly form experience</li>
+                            <li>Apply CSS to enhance form aesthetics</li>
+                        </ul>
+                        
+                        <h4>Required Elements:</h4>
+                        <ul>
+                            <li>Various input types (text, email, password, checkbox, radio, select, etc.)</li>
+                            <li>Fieldsets and legends for grouping related inputs</li>
+                            <li>Labels properly associated with inputs</li>
+                            <li>Required field indicators</li>
+                            <li>Submit and reset buttons</li>
+                            <li>Success message or confirmation page</li>
+                        </ul>
+                        
+                        <h4>CSS Requirements:</h4>
+                        <ul>
+                            <li>Custom styling for all form elements</li>
+                            <li>Focus states for improved accessibility</li>
+                            <li>Visual feedback for validation states</li>
+                            <li>Responsive layout that works on mobile devices</li>
+                            <li>Consistent design language throughout the form</li>
+                        </ul>
+                    </div>
+                    
+                    <button class="collapsible">Code Example: Form Structure</button>
+                    <div class="collapsible-content">
+                        <div class="code-block">
+                            <pre><code>&lt;form id="registration-form" action="#" method="post"&gt;
+    &lt;h2&gt;Create an Account&lt;/h2&gt;
+    
+    &lt;div class="form-group"&gt;
+        &lt;label for="username"&gt;Username&lt;/label&gt;
+        &lt;input type="text" id="username" name="username" required 
+               minlength="4" maxlength="20" pattern="[a-zA-Z0-9_]+"&gt;
+        &lt;small&gt;4-20 characters, letters, numbers, and underscores only&lt;/small&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="form-group"&gt;
+        &lt;label for="email"&gt;Email Address&lt;/label&gt;
+        &lt;input type="email" id="email" name="email" required&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="form-group"&gt;
+        &lt;label for="password"&gt;Password&lt;/label&gt;
+        &lt;input type="password" id="password" name="password" required 
+               minlength="8" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"&gt;
+        &lt;small&gt;At least 8 characters, including uppercase, lowercase, and numbers&lt;/small&gt;
+    &lt;/div&gt;
+    
+    &lt;fieldset&gt;
+        &lt;legend&gt;Personal Information&lt;/legend&gt;
+        
+        &lt;div class="form-row"&gt;
+            &lt;div class="form-group"&gt;
+                &lt;label for="first-name"&gt;First Name&lt;/label&gt;
+                &lt;input type="text" id="first-name" name="first-name" required&gt;
+            &lt;/div&gt;
+            
+            &lt;div class="form-group"&gt;
+                &lt;label for="last-name"&gt;Last Name&lt;/label&gt;
+                &lt;input type="text" id="last-name" name="last-name" required&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="form-group"&gt;
+            &lt;label for="birthdate"&gt;Date of Birth&lt;/label&gt;
+            &lt;input type="date" id="birthdate" name="birthdate" required&gt;
+        &lt;/div&gt;
+    &lt;/fieldset&gt;
+    
+    &lt;fieldset&gt;
+        &lt;legend&gt;Preferences&lt;/legend&gt;
+        
+        &lt;div class="form-group"&gt;
+            &lt;label&gt;Interests (select all that apply):&lt;/label&gt;
+            &lt;div class="checkbox-group"&gt;
+                &lt;label&gt;
+                    &lt;input type="checkbox" name="interests" value="technology"&gt;
+                    Technology
+                &lt;/label&gt;
+                &lt;label&gt;
+                    &lt;input type="checkbox" name="interests" value="design"&gt;
+                    Design
+                &lt;/label&gt;
+                &lt;label&gt;
+                    &lt;input type="checkbox" name="interests" value="business"&gt;
+                    Business
+                &lt;/label&gt;
+                &lt;label&gt;
+                    &lt;input type="checkbox" name="interests" value="marketing"&gt;
+                    Marketing
+                &lt;/label&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        
+        &lt;div class="form-group"&gt;
+            &lt;label&gt;How did you hear about us?&lt;/label&gt;
+            &lt;div class="radio-group"&gt;
+                &lt;label&gt;
+                    &lt;input type="radio" name="referral" value="search" required&gt;
+                    Search Engine
+                &lt;/label&gt;
+                &lt;label&gt;
+                    &lt;input type="radio" name="referral" value="social"&gt;
+                    Social Media
+                &lt;/label&gt;
+                &lt;label&gt;
+                    &lt;input type="radio" name="referral" value="friend"&gt;
+                    Friend/Colleague
+                &lt;/label&gt;
+                &lt;label&gt;
+                    &lt;input type="radio" name="referral" value="other"&gt;
+                    Other
+                &lt;/label&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/fieldset&gt;
+    
+    &lt;div class="form-group"&gt;
+        &lt;label for="comments"&gt;Additional Comments&lt;/label&gt;
+        &lt;textarea id="comments" name="comments" rows="4"&gt;&lt;/textarea&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="form-group checkbox-single"&gt;
+        &lt;label&gt;
+            &lt;input type="checkbox" name="terms" required&gt;
+            I agree to the Terms and Conditions
+        &lt;/label&gt;
+    &lt;/div&gt;
+    
+    &lt;div class="form-buttons"&gt;
+        &lt;button type="reset" class="btn-secondary"&gt;Reset&lt;/button&gt;
+        &lt;button type="submit" class="btn-primary"&gt;Create Account&lt;/button&gt;
+    &lt;/div&gt;
+&lt;/form&gt;</code></pre>
+                        </div>
+                    </div>
+                    
+                    <button class="collapsible">Code Example: Form Styling</button>
+                    <div class="collapsible-content">
+                        <div class="code-block">
+                            <pre><code>/* Form Styling */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 1rem;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+/* Validation styling */
+input:invalid:not(:focus):not(:placeholder-shown) {
+    border-color: #e74c3c;
+}
+
+input:valid:not(:placeholder-shown) {
+    border-color: #2ecc71;
+}
+
+small {
+    display: block;
+    margin-top: 0.25rem;
+    color: #6c757d;
+    font-size: 0.875rem;
+}
+
+/* Checkboxes and radio buttons */
+.checkbox-group, .radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+}
+
+.checkbox-group label, .radio-group label {
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.checkbox-group input, .radio-group input {
+    width: auto;
+    margin-right: 0.5rem;
+}
+
+.checkbox-single label {
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+}
+
+.checkbox-single input {
+    width: auto;
+    margin-right: 0.5rem;
+}
+
+/* Fieldsets */
+fieldset {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+legend {
+    padding: 0 0.5rem;
+    font-weight: 600;
+}
+
+/* Buttons */
+.form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+button {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+.btn-secondary {
+    background-color: #e9ecef;
+    color: #495057;
+}
+
+.btn-secondary:hover {
+    background-color: #dee2e6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    fieldset {
+        padding: 0.5rem;
+    }
+    
+    .form-buttons {
+        flex-direction: column;
+    }
+    
+    button {
+        width: 100%;
+    }
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Project 4: Responsive Portfolio</h2>
+            
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8" alt="Portfolio on multiple devices" class="project-img">
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span class="tag">Advanced</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Grid</span>
+                        <span class="tag">Responsive</span>
+                    </div>
+                    <h3>Responsive Portfolio</h3>
+                    <p>Create a professional portfolio website to showcase your projects and skills, with a focus on responsive design.</p>
+                    
+                    <button class="collapsible">Project Requirements</button>
+                    <div class="collapsible-content">
+                        <h4>Objectives:</h4>
+                        <ul>
+                            <li>Build a comprehensive portfolio website</li>
+                            <li>Implement CSS Grid for complex layouts</li>
+                            <li>Create a fully responsive design that works on all devices</li>
+                            <li>Apply advanced CSS techniques for visual appeal</li>
+                        </ul>
+                        
+                        <h4>Required Elements:</h4>
+                        <ul>
+                            <li>Hero section with introduction and call-to-action</li>
+                            <li>About section with your background and skills</li>
+                            <li>Projects section with grid layout and project cards</li>
+                            <li>Skills/services section highlighting your expertise</li>
+                            <li>Testimonials or recommendations</li>
+                            <li>Contact section with form and alternative contact methods</li>
+                            <li>Responsive navigation with mobile menu</li>
+                        </ul>
+                        
+                        <h4>CSS Requirements:</h4>
+                        <ul>
+                            <li>CSS Grid for page layout and project gallery</li>
+                            <li>Media queries for responsive design</li>
+                            <li>CSS animations and transitions for interactive elements</li>
+                            <li>Custom styling for all components</li>
+                            <li>Consistent color scheme and typography</li>
+                            <li>Dark/light mode toggle (optional challenge)</li>
+                        </ul>
+                    </div>
+                    
+                    <button class="collapsible">Portfolio Best Practices</button>
+                    <div class="collapsible-content">
+                        <h4>Content Tips:</h4>
+                        <ul>
+                            <li>Keep your introduction clear and concise</li>
+                            <li>Highlight your most impressive projects first</li>
+                            <li>Include detailed project descriptions with technologies used</li>
+                            <li>Add links to live demos or GitHub repositories when possible</li>
+                            <li>Use real testimonials if available</li>
+                            <li>Make your contact information easily accessible</li>
+                        </ul>
+                        
+                        <h4>Design Tips:</h4>
+                        <ul>
+                            <li>Use a clean, professional design that doesn't distract from your work</li>
+                            <li>Ensure sufficient contrast for readability</li>
+                            <li>Use consistent spacing throughout the site</li>
+                            <li>Optimize images for fast loading</li>
+                            <li>Test on multiple devices and browsers</li>
+                            <li>Consider accessibility for all users</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>Tips for Success</h2>
+            
+            <div class="card">
+                <h3>Project Workflow</h3>
+                <ol>
+                    <li><strong>Plan first:</strong> Sketch your layout and identify the elements you'll need</li>
+                    <li><strong>Start with HTML:</strong> Build the structure before adding styles</li>
+                    <li><strong>Mobile-first approach:</strong> Design for small screens, then add complexity for larger screens</li>
+                    <li><strong>Test frequently:</strong> Check your work in different browsers and screen sizes</li>
+                    <li><strong>Refine and optimize:</strong> Look for ways to improve your code and design</li>
+                </ol>
+            </div>
+            
+            <div class="card">
+                <h3>Common Challenges and Solutions</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Challenge</th>
+                            <th>Solution</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Layout breaks on certain screen sizes</td>
+                            <td>Use media queries to adjust layout at specific breakpoints</td>
+                        </tr>
+                        <tr>
+                            <td>Images don't resize properly</td>
+                            <td>Use <code>max-width: 100%; height: auto;</code> for responsive images</td>
+                        </tr>
+                        <tr>
+                            <td>Text is hard to read on certain backgrounds</td>
+                            <td>Ensure sufficient color contrast and consider adding a semi-transparent background</td>
+                        </tr>
+                        <tr>
+                            <td>Navigation menu doesn't work well on mobile</td>
+                            <td>Implement a hamburger menu for small screens</td>
+                        </tr>
+                        <tr>
+                            <td>Forms look different across browsers</td>
+                            <td>Use a CSS reset and consistent styling for form elements</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="card">
+                <h3>Next Steps After Completing Projects</h3>
+                <ul>
+                    <li>Share your projects on GitHub to build your portfolio</li>
+                    <li>Ask for feedback from peers or online communities</li>
+                    <li>Refine your projects based on feedback</li>
+                    <li>Challenge yourself by adding additional features</li>
+                    <li>Start learning JavaScript to add interactivity to your projects</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html-basics.html">HTML Basics</a></li>
+                <li><a href="css-basics.html">CSS Basics</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resources.html">Resources</a></li>
+            </ul>
+            <p class="copyright">© 2025 CodeMaster. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+        
+        // Dark Mode Toggle
+        const themeToggle = document.getElementById('theme-toggle');
+        const body = document.body;
+        
+        themeToggle.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+            
+            // Update icon
+            const icon = themeToggle.querySelector('i');
+            if (body.classList.contains('dark-mode')) {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+            } else {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+            }
+        });
+        
+        // Collapsible Sections
+        const collapsibles = document.getElementsByClassName('collapsible');
+        
+        for (let i = 0; i < collapsibles.length; i++) {
+            collapsibles[i].addEventListener('click', function() {
+                this.classList.toggle('active');
+                const content = this.nextElementSibling;
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                } else {
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
